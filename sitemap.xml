@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aipricelog.com/</loc><lastmod>2026-11-28</lastmod></url>
-<url><loc>https://aipricelog.com/changes.html</loc><lastmod>2026-11-28</lastmod></url>
+<url><loc>https://aipricelog.com/</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://aipricelog.com/changes.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://aipricelog.com/about.html</loc><lastmod>2023-11-22</lastmod></url>
 <url><loc>https://aipricelog.com/openai/</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://aipricelog.com/anthropic/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://aipricelog.com/google/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://aipricelog.com/xai/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://aipricelog.com/deepseek/</loc><lastmod>2026-10-01</lastmod></url>
-<url><loc>https://aipricelog.com/mistral/</loc><lastmod>2026-11-18</lastmod></url>
+<url><loc>https://aipricelog.com/mistral/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://aipricelog.com/models/ministral-3-3b/</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://aipricelog.com/models/gpt-5-nano/</loc><lastmod>2026-01-14</lastmod></url>
 <url><loc>https://aipricelog.com/models/ministral-3-8b/</loc><lastmod>2026-03-02</lastmod></url>
@@ -21,7 +21,6 @@
 <url><loc>https://aipricelog.com/models/mistral-tiny/</loc><lastmod>2024-05-31</lastmod></url>
 <url><loc>https://aipricelog.com/models/gpt-4o-mini/</loc><lastmod>2024-07-18</lastmod></url>
 <url><loc>https://aipricelog.com/models/mistral-small/</loc><lastmod>2026-08-20</lastmod></url>
-<url><loc>https://aipricelog.com/models/open-mistral-nemo/</loc><lastmod>2024-07-20</lastmod></url>
 <url><loc>https://aipricelog.com/models/deepseek-v3-2/</loc><lastmod>2025-12-02</lastmod></url>
 <url><loc>https://aipricelog.com/models/codestral/</loc><lastmod>2026-08-20</lastmod></url>
 <url><loc>https://aipricelog.com/models/gpt-5-6-luna/</loc><lastmod>2026-08-20</lastmod></url>

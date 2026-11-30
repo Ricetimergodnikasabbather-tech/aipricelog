@@ -11,7 +11,6 @@ claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.1,0.5,0.01,0.05,0.25,1000000,12800
 mistral-tiny,Mistral Tiny,Mistral,0.25,0.25,0.025,,,32000,8191,false,false,false,false,
 gpt-4o-mini,GPT-4o Mini,OpenAI,0.15,0.6,0.075,0.075,0.3,128000,16384,true,false,true,false,2027-01-14
 mistral-small,Mistral Small,Mistral,0.15,0.6,0.015,,,262144,262144,true,true,false,false,
-open-mistral-nemo,Open Mistral Nemo,Mistral,0.3,0.3,0.03,,,128000,128000,false,false,false,false,
 deepseek-v3-2,DeepSeek V3.2,DeepSeek,0.28,0.4,0.028,,,163840,163840,false,true,true,false,
 codestral,Codestral,Mistral,0.3,0.9,0.03,,,128000,128000,false,false,false,false,
 gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,true,false,

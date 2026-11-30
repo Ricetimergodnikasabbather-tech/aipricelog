@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-11-30",
+  "key": "open-mistral-nemo",
+  "model": "Open Mistral Nemo",
+  "provider": "Mistral",
+  "commit": "69caf5c5b235bf90abcab9104d8b9a5c21abf939",
+  "type": "removed"
+ },
+ {
   "date": "2026-11-28",
   "key": "grok-code-fast-1",
   "model": "Grok Code Fast 1",

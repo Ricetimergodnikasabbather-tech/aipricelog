@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:39Z",
+ "updated": "2026-11-30T19:25Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -360,35 +360,6 @@
    ],
    "source": "https://docs.mistral.ai/models/model-cards/mistral-small-4-0-26-03",
    "src": "mistral-small-latest"
-  },
-  {
-   "key": "open-mistral-nemo",
-   "name": "Open Mistral Nemo",
-   "provider": "Mistral",
-   "input": 0.3,
-   "output": 0.3,
-   "cached": 0.03,
-   "cacheWrite": null,
-   "batchIn": null,
-   "batchOut": null,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 128000,
-   "maxOutput": 128000,
-   "vision": false,
-   "reasoning": false,
-   "caching": false,
-   "tools": false,
-   "pdf": false,
-   "web": false,
-   "preview": false,
-   "deprecates": null,
-   "apiNames": [
-    "open-mistral-nemo"
-   ],
-   "source": "https://mistral.ai/technology/",
-   "src": "open-mistral-nemo"
   },
   {
    "key": "deepseek-v3-2",
