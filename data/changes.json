@@ -1,5 +1,119 @@
 [
  {
+  "date": "2026-12-02",
+  "key": "gpt-5-6",
+  "model": "GPT-5.6",
+  "provider": "OpenAI",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "input",
+  "old": 4,
+  "new": 5
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gpt-5-6",
+  "model": "GPT-5.6",
+  "provider": "OpenAI",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "output",
+  "old": 20,
+  "new": 30
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gpt-5-6-sol",
+  "model": "GPT-5.6 Sol",
+  "provider": "OpenAI",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "input",
+  "old": 4,
+  "new": 5
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gpt-5-6-sol",
+  "model": "GPT-5.6 Sol",
+  "provider": "OpenAI",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "output",
+  "old": 20,
+  "new": 30
+ },
+ {
+  "date": "2026-12-02",
+  "key": "voxtral-small",
+  "model": "Voxtral Small",
+  "provider": "Mistral",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "output",
+  "old": 0.4,
+  "new": 0.3
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-4-argon",
+  "model": "Gemini 4 Argon",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "input",
+  "old": 2,
+  "new": 4
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-4-argon",
+  "model": "Gemini 4 Argon",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "output",
+  "old": 10,
+  "new": 20
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-4-carbon",
+  "model": "Gemini 4 Carbon",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "input",
+  "old": 2,
+  "new": 4
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-4-carbon",
+  "model": "Gemini 4 Carbon",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "output",
+  "old": 10,
+  "new": 20
+ },
+ {
+  "date": "2026-12-02",
+  "key": "claude-sonnet-4-5",
+  "model": "Claude Sonnet 4.5",
+  "provider": "Anthropic",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-2-5-flash",
+  "model": "Gemini 2.5 Flash",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-02",
+  "key": "gemini-2-5-pro",
+  "model": "Gemini 2.5 Pro",
+  "provider": "Google",
+  "commit": "68f48c96e2c5772a3acd868157154f021eaaf8e1",
+  "type": "removed"
+ },
+ {
   "date": "2026-11-30",
   "key": "open-mistral-nemo",
   "model": "Open Mistral Nemo",
