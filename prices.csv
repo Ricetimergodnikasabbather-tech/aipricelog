@@ -12,7 +12,7 @@ mistral-tiny,Mistral Tiny,Mistral,0.25,0.25,0.025,,,32000,8191,false,false,false
 gpt-4o-mini,GPT-4o Mini,OpenAI,0.15,0.6,0.075,0.075,0.3,128000,16384,true,false,true,false,2027-01-14
 mistral-small,Mistral Small,Mistral,0.15,0.6,0.015,,,262144,262144,true,true,false,false,
 deepseek-v3-2,DeepSeek V3.2,DeepSeek,0.28,0.4,0.028,,,163840,163840,false,true,true,false,
-codestral,Codestral,Mistral,0.3,0.9,0.03,,,128000,128000,false,false,false,false,
+codestral,Codestral,Mistral,0.3,0.9,0.03,,,128000,128000,false,false,false,false,2026-12-31
 gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,true,false,
 gpt-5-4-nano,GPT-5.4 Nano,OpenAI,0.2,1.25,0.02,0.1,0.625,272000,128000,true,true,true,false,2027-04-01
 deepseek-v3,DeepSeek V3,DeepSeek,0.27,1.1,0.07,,,65536,8192,false,false,true,false,
@@ -65,7 +65,7 @@ gpt-5-4,GPT-5.4,OpenAI,2.5,15,0.25,1.25,7.5,1050000,128000,true,true,true,false,
 claude-sonnet-4-6,Claude Sonnet 4.6,Anthropic,3,15,0.3,1.5,7.5,1000000,128000,true,true,true,false,
 gemini-4-neon,Gemini 4 Neon,Google,3,15,0.15,1.5,7.5,1048576,1048576,true,true,true,false,
 claude-opus-5-5,Claude Opus 5.5,Anthropic,4,20,0.2,2,10,1000000,128000,true,true,true,false,
-gemini-4-argon,Gemini 4 Argon,Google,4,20,0.2,2,10,1048576,1048576,true,true,true,false,
+gemini-4-argon,Gemini 4 Argon,Google,4,20,0.2,2,10,1048576,1048576,true,true,true,false,2026-12-15
 gemini-4-carbon,Gemini 4 Carbon,Google,4,20,0.2,2,10,1048576,1048576,true,true,true,false,
 claude-opus-4-5,Claude Opus 4.5,Anthropic,5,25,0.5,2.5,12.5,200000,64000,true,true,true,false,2027-01-22
 claude-opus-4-6,Claude Opus 4.6,Anthropic,5,25,0.5,2.5,12.5,1000000,128000,true,true,true,false,

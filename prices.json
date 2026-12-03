@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:52Z",
+ "updated": "2026-12-03T07:40Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -412,7 +412,7 @@
    "pdf": false,
    "web": false,
    "preview": false,
-   "deprecates": null,
+   "deprecates": "2026-12-31",
    "apiNames": [
     "codestral-2508",
     "codestral-latest"
@@ -1999,7 +1999,7 @@
    "pdf": true,
    "web": true,
    "preview": false,
-   "deprecates": null,
+   "deprecates": "2026-12-15",
    "apiNames": [
     "gemini-4-argon"
    ],
