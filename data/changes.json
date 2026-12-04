@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-04",
+  "key": "gemini-omni-1-1-flash",
+  "model": "Gemini Omni 1.1 Flash",
+  "provider": "Google",
+  "commit": "c2cc04fc36d934e61ef48bb1978611263267d10e",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-02",
   "key": "gpt-5-6",
   "model": "GPT-5.6",
