@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:58Z",
+ "updated": "2026-12-05T15:43Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -1142,7 +1142,7 @@
    "pdf": false,
    "web": false,
    "preview": false,
-   "deprecates": null,
+   "deprecates": "2027-04-30",
    "apiNames": [
     "mistral-medium-3"
    ],
