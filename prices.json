@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:50Z",
+ "updated": "2026-12-08T18:40Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -1190,8 +1190,8 @@
    "output": 6,
    "cached": 0.3,
    "cacheWrite": null,
-   "batchIn": null,
-   "batchOut": null,
+   "batchIn": 1.6,
+   "batchOut": 4.8,
    "longIn": 4,
    "longOut": 12,
    "longAt": 200000,
