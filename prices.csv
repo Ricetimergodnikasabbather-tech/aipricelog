@@ -17,8 +17,7 @@ gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,tr
 gpt-5-4-nano,GPT-5.4 Nano,OpenAI,0.2,1.25,0.02,0.1,0.625,272000,128000,true,true,true,false,2027-04-01
 deepseek-v3,DeepSeek V3,DeepSeek,0.27,1.1,0.07,,,65536,8192,false,false,true,false,
 deepseek-v4-1-flash,DeepSeek V4.1 Flash,Mistral,0.3,1.2,0.007,,,1048576,131072,true,true,true,false,
-deepseek-v4-flash,DeepSeek V4 Flash,DeepSeek,0.3,1.2,0.006,,,1000000,393216,true,true,true,false,
-deepseek-v4-flash-vision-exp,DeepSeek V4 Flash Vision Exp,DeepSeek,0.3,1.2,0.006,,,1000000,393216,true,true,true,true,
+deepseek-flash,DeepSeek Flash,DeepSeek,0.3,1.2,0.006,,,1000000,393216,true,true,true,false,
 gemini-3-1-flash-lite,Gemini 3.1 Flash Lite,Google,0.25,1.5,0.025,0.125,0.75,1048576,65536,true,true,true,false,2027-05-07
 gpt-5-mini,GPT-5 Mini,OpenAI,0.25,2,0.025,0.125,1,272000,128000,true,true,true,false,2026-12-11
 gpt-4-1-mini,GPT-4.1 Mini,OpenAI,0.4,1.6,0.1,0.2,0.8,1047576,32768,true,false,true,false,2027-01-14

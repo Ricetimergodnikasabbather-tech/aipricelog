@@ -1,4 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>AI Price Log: price changes</title><link>https://aipricelog.com/changes.html</link><description>Dated AI API price changes across OpenAI, Anthropic, Google, xAI, DeepSeek and Mistral.</description>
+<item><title>DeepSeek Flash (DeepSeek): New model listed: $0.3 in / $1.2 out</title><link>https://aipricelog.com/models/deepseek-flash/</link><guid isPermaLink="false">2026-12-09-deepseek-flash-added</guid><pubDate>Wed, 09 Dec 2026 06:17:00 GMT</pubDate></item>
+<item><title>DeepSeek V4 Flash (DeepSeek): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-12-09-deepseek-v4-flash-removed</guid><pubDate>Wed, 09 Dec 2026 06:17:00 GMT</pubDate></item>
+<item><title>DeepSeek V4 Flash Vision Exp (DeepSeek): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-12-09-deepseek-v4-flash-vision-exp-removed</guid><pubDate>Wed, 09 Dec 2026 06:17:00 GMT</pubDate></item>
 <item><title>Gemini Omni 1.1 Flash (Google): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-12-04-gemini-omni-1-1-flash-removed</guid><pubDate>Fri, 04 Dec 2026 06:17:00 GMT</pubDate></item>
 <item><title>GPT-5.6 (OpenAI): Input price: $4.00 → $5.00 (+25%)</title><link>https://aipricelog.com/models/gpt-5-6/</link><guid isPermaLink="false">2026-12-02-gpt-5-6-input</guid><pubDate>Wed, 02 Dec 2026 06:17:00 GMT</pubDate></item>
 <item><title>GPT-5.6 (OpenAI): Output price: $20.00 → $30.00 (+50%)</title><link>https://aipricelog.com/models/gpt-5-6/</link><guid isPermaLink="false">2026-12-02-gpt-5-6-output</guid><pubDate>Wed, 02 Dec 2026 06:17:00 GMT</pubDate></item>
@@ -46,7 +49,4 @@
 <item><title>GPT-4 (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-gpt-4-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
 <item><title>GPT-4 Preview (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-gpt-4-preview-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
 <item><title>GPT-4 Turbo (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-gpt-4-turbo-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
-<item><title>GPT-4.1 Nano (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-gpt-4-1-nano-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
-<item><title>o1 (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-o1-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
-<item><title>o3 Mini (OpenAI): Removed from listings</title><link>https://aipricelog.com/changes.html</link><guid isPermaLink="false">2026-10-24-o3-mini-removed</guid><pubDate>Sat, 24 Oct 2026 06:17:00 GMT</pubDate></item>
 </channel></rss>

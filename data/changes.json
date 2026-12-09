@@ -1,5 +1,30 @@
 [
  {
+  "date": "2026-12-09",
+  "key": "deepseek-flash",
+  "model": "DeepSeek Flash",
+  "provider": "DeepSeek",
+  "commit": "8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65",
+  "type": "added",
+  "note": "$0.3 in / $1.2 out"
+ },
+ {
+  "date": "2026-12-09",
+  "key": "deepseek-v4-flash",
+  "model": "DeepSeek V4 Flash",
+  "provider": "DeepSeek",
+  "commit": "8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-09",
+  "key": "deepseek-v4-flash-vision-exp",
+  "model": "DeepSeek V4 Flash Vision Exp",
+  "provider": "DeepSeek",
+  "commit": "8054a3cd277ab6e1ae2a9ffa8fe4071a19a8ff65",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-04",
   "key": "gemini-omni-1-1-flash",
   "model": "Gemini Omni 1.1 Flash",

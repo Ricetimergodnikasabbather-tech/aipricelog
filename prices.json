@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:40Z",
+ "updated": "2026-12-09T21:15Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -538,8 +538,8 @@
    "src": "deepseek-v4-1-flash-1017"
   },
   {
-   "key": "deepseek-v4-flash",
-   "name": "DeepSeek V4 Flash",
+   "key": "deepseek-flash",
+   "name": "DeepSeek Flash",
    "provider": "DeepSeek",
    "input": 0.3,
    "output": 1.2,
@@ -561,40 +561,10 @@
    "preview": false,
    "deprecates": null,
    "apiNames": [
-    "deepseek-flash",
-    "deepseek-v4-flash"
+    "deepseek-flash"
    ],
    "source": "https://api-docs.deepseek.com/quick_start/pricing",
-   "src": "deepseek-v4-flash"
-  },
-  {
-   "key": "deepseek-v4-flash-vision-exp",
-   "name": "DeepSeek V4 Flash Vision Exp",
-   "provider": "DeepSeek",
-   "input": 0.3,
-   "output": 1.2,
-   "cached": 0.006,
-   "cacheWrite": null,
-   "batchIn": null,
-   "batchOut": null,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 1000000,
-   "maxOutput": 393216,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": false,
-   "web": true,
-   "preview": true,
-   "deprecates": null,
-   "apiNames": [
-    "deepseek-v4-flash-vision-exp"
-   ],
-   "source": "https://api-docs.deepseek.com/quick_start/pricing",
-   "src": "deepseek-v4-flash-vision-exp"
+   "src": "deepseek-flash"
   },
   {
    "key": "gemini-3-1-flash-lite",
