@@ -5,7 +5,7 @@
 <url><loc>https://aipricelog.com/about.html</loc><lastmod>2023-11-22</lastmod></url>
 <url><loc>https://aipricelog.com/openai/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://aipricelog.com/anthropic/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://aipricelog.com/google/</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://aipricelog.com/google/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://aipricelog.com/xai/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://aipricelog.com/deepseek/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://aipricelog.com/mistral/</loc><lastmod>2026-12-02</lastmod></url>
@@ -52,6 +52,7 @@
 <url><loc>https://aipricelog.com/models/grok-4-7/</loc><lastmod>2026-09-21</lastmod></url>
 <url><loc>https://aipricelog.com/models/gemini-4-hydrogen/</loc><lastmod>2026-11-13</lastmod></url>
 <url><loc>https://aipricelog.com/models/gemini-3-5-flash/</loc><lastmod>2026-05-19</lastmod></url>
+<url><loc>https://aipricelog.com/models/gemini-omni-1-1-flash/</loc><lastmod>2026-11-06</lastmod></url>
 <url><loc>https://aipricelog.com/models/gemini-omni-1-2-flash/</loc><lastmod>2026-11-06</lastmod></url>
 <url><loc>https://aipricelog.com/models/genie-4/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://aipricelog.com/models/gpt-5/</loc><lastmod>2026-01-14</lastmod></url>
