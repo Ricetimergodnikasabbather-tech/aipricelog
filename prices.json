@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:58Z",
+ "updated": "2026-12-11T23:40Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -1301,35 +1301,6 @@
    "src": "gemini-3.5-flash"
   },
   {
-   "key": "gemini-omni-1-1-flash",
-   "name": "Gemini Omni 1.1 Flash",
-   "provider": "Google",
-   "input": 1.5,
-   "output": 9,
-   "cached": null,
-   "cacheWrite": null,
-   "batchIn": null,
-   "batchOut": null,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 131072,
-   "maxOutput": 65536,
-   "vision": true,
-   "reasoning": true,
-   "caching": false,
-   "tools": false,
-   "pdf": false,
-   "web": false,
-   "preview": false,
-   "deprecates": "2026-12-10",
-   "apiNames": [
-    "gemini-omni-1.1-flash"
-   ],
-   "source": "https://ai.google.dev/gemini-api/docs/models/gemini-omni-flash",
-   "src": "gemini-omni-1.1-flash"
-  },
-  {
    "key": "gemini-omni-1-2-flash",
    "name": "Gemini Omni 1.2 Flash",
    "provider": "Google",
@@ -2414,6 +2385,35 @@
    ],
    "source": "https://developers.openai.com/api/docs/pricing",
    "src": "gpt-6.2-astra-law"
+  },
+  {
+   "key": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "provider": "OpenAI",
+   "input": 8,
+   "output": 40,
+   "cached": 0.4,
+   "cacheWrite": 10,
+   "batchIn": 4,
+   "batchOut": 20,
+   "longIn": 16,
+   "longOut": 60,
+   "longAt": 272000,
+   "context": 922000,
+   "maxOutput": 128000,
+   "vision": true,
+   "reasoning": true,
+   "caching": true,
+   "tools": true,
+   "pdf": true,
+   "web": true,
+   "preview": false,
+   "deprecates": null,
+   "apiNames": [
+    "gpt-6.3-astra"
+   ],
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "src": "gpt-6.3-astra"
   },
   {
    "key": "claude-fable-5",

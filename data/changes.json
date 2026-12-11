@@ -1,5 +1,22 @@
 [
  {
+  "date": "2026-12-11",
+  "key": "gpt-6-3-astra",
+  "model": "GPT-6.3 Astra",
+  "provider": "OpenAI",
+  "commit": "e3d23d8baefe87adfa165742812fe21aacde1ba9",
+  "type": "added",
+  "note": "$8 in / $40 out"
+ },
+ {
+  "date": "2026-12-11",
+  "key": "gemini-omni-1-1-flash",
+  "model": "Gemini Omni 1.1 Flash",
+  "provider": "Google",
+  "commit": "e3d23d8baefe87adfa165742812fe21aacde1ba9",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-09",
   "key": "deepseek-flash",
   "model": "DeepSeek Flash",
