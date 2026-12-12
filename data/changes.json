@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-12",
+  "key": "gpt-5",
+  "model": "GPT-5",
+  "provider": "OpenAI",
+  "commit": "343ab6a568a4d18fea10dcbc9dceedcc00d31f91",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-12",
+  "key": "gpt-5-mini",
+  "model": "GPT-5 Mini",
+  "provider": "OpenAI",
+  "commit": "343ab6a568a4d18fea10dcbc9dceedcc00d31f91",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-12",
+  "key": "gpt-5-nano",
+  "model": "GPT-5 Nano",
+  "provider": "OpenAI",
+  "commit": "343ab6a568a4d18fea10dcbc9dceedcc00d31f91",
+  "type": "removed"
+ },
+ {
+  "date": "2026-12-12",
+  "key": "o3",
+  "model": "o3",
+  "provider": "OpenAI",
+  "commit": "343ab6a568a4d18fea10dcbc9dceedcc00d31f91",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-11",
   "key": "gpt-6-3-astra",
   "model": "GPT-6.3 Astra",

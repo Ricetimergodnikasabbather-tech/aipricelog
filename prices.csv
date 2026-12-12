@@ -1,6 +1,5 @@
 key,name,provider,input,output,cached_input,batch_input,batch_output,context,max_output,vision,reasoning,caching,preview,retires
 ministral-3-3b,Ministral 3 3B,Mistral,0.1,0.1,0.01,,,262144,131072,true,false,false,false,
-gpt-5-nano,GPT-5 Nano,OpenAI,0.05,0.4,0.005,0.025,0.2,272000,128000,true,true,true,false,2026-12-11
 ministral-3-8b,Ministral 3 8B,Mistral,0.15,0.15,0.015,,,262144,262144,true,false,false,false,
 voxtral-small,Voxtral Small,Mistral,0.1,0.3,0.01,,,32768,32768,false,false,false,false,
 deepseek-coder,DeepSeek Coder,DeepSeek,0.14,0.28,0.014,,,128000,4096,false,false,true,false,
@@ -19,7 +18,6 @@ deepseek-v3,DeepSeek V3,DeepSeek,0.27,1.1,0.07,,,65536,8192,false,false,true,fal
 deepseek-v4-1-flash,DeepSeek V4.1 Flash,Mistral,0.3,1.2,0.007,,,1048576,131072,true,true,true,false,
 deepseek-flash,DeepSeek Flash,DeepSeek,0.3,1.2,0.006,,,1000000,393216,true,true,true,false,
 gemini-3-1-flash-lite,Gemini 3.1 Flash Lite,Google,0.25,1.5,0.025,0.125,0.75,1048576,65536,true,true,true,false,2027-05-07
-gpt-5-mini,GPT-5 Mini,OpenAI,0.25,2,0.025,0.125,1,272000,128000,true,true,true,false,2026-12-11
 gpt-4-1-mini,GPT-4.1 Mini,OpenAI,0.4,1.6,0.1,0.2,0.8,1047576,32768,true,false,true,false,2027-01-14
 mistral-large-3,Mistral Large 3,Mistral,0.5,1.5,0.05,,,262144,262144,true,false,false,false,
 gemini-3-5-flash-lite,Gemini 3.5 Flash Lite,Google,0.3,2.5,0.03,0.15,1.25,1048576,65536,true,true,true,false,
@@ -44,11 +42,9 @@ gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1.5,7.5,0.075,0.75,3.75,1048576,10485
 gemini-3-5-flash,Gemini 3.5 Flash,Google,1.5,9,0.15,0.75,4.5,1048576,65536,true,true,true,false,
 gemini-omni-1-2-flash,Gemini Omni 1.2 Flash,Google,1.5,9,,,,131072,65536,true,true,false,false,
 genie-4,Genie 4,Google,1.5,9,,,,1048576,65536,true,false,false,false,
-gpt-5,GPT-5,OpenAI,1.25,10,0.125,0.625,5,272000,128000,true,true,true,false,2026-12-11
 gpt-5-1,GPT-5.1,OpenAI,1.25,10,0.125,0.625,5,272000,128000,true,true,true,false,2027-04-01
 gpt-5-search-api,GPT-5 Search API,OpenAI,1.25,10,0.125,,,272000,128000,true,false,true,false,
 gpt-4-1,GPT-4.1,OpenAI,2,8,0.5,1,4,1047576,32768,true,false,true,false,2027-01-14
-o3,o3,OpenAI,2,8,0.5,1,4,200000,100000,true,true,true,false,2026-12-11
 claude-sonnet-5,Claude Sonnet 5,Anthropic,2,10,0.2,1,5,1000000,128000,true,true,true,false,
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,2,10,0.1,1,5,1000000,128000,true,true,true,false,
 gpt-6-sol,GPT-6 Sol,OpenAI,2,10,0.2,1,5,922000,128000,true,true,true,false,
@@ -77,9 +73,9 @@ gpt-5-6-sol,GPT-5.6 Sol,OpenAI,5,30,0.5,2.5,15,922000,128000,true,true,true,fals
 gpt-5-5,GPT-5.5,OpenAI,5,30,0.5,2.5,15,1050000,128000,true,true,true,false,
 claude-mythos-5-2,Claude Mythos 5.2,Anthropic,8,40,0.2,4,20,1000000,128000,true,true,true,false,
 claude-fable-5-2,Claude Fable 5.2,Anthropic,8,40,0.2,4,20,1000000,128000,true,true,true,false,
+gpt-6-3-astra,GPT-6.3 Astra,OpenAI,8,40,0.4,4,20,922000,128000,true,true,true,false,
 gpt-6-2-astra,GPT-6.2 Astra,OpenAI,8,40,0.4,4,20,922000,128000,true,true,true,false,
 gpt-6-2-astra-law,GPT-6.2 Astra Law,OpenAI,8,40,0.4,,,922000,128000,true,true,true,false,
-gpt-6-3-astra,GPT-6.3 Astra,OpenAI,8,40,0.4,4,20,922000,128000,true,true,true,false,
 claude-fable-5,Claude Fable 5,Anthropic,10,50,1,5,25,1000000,128000,true,true,true,false,
 claude-fable-5-1,Claude Fable 5.1,Anthropic,10,50,0.25,5,25,1000000,128000,true,true,true,false,
 gpt-6-astra,GPT-6 Astra,OpenAI,10,50,1,5,25,922000,128000,true,true,true,false,

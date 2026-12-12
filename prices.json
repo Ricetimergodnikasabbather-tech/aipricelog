@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:40Z",
+ "updated": "2026-12-12T22:22Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -33,36 +33,6 @@
    ],
    "source": "https://docs.mistral.ai/models/ministral-3-3b-25-12",
    "src": "ministral-3b-latest"
-  },
-  {
-   "key": "gpt-5-nano",
-   "name": "GPT-5 Nano",
-   "provider": "OpenAI",
-   "input": 0.05,
-   "output": 0.4,
-   "cached": 0.005,
-   "cacheWrite": null,
-   "batchIn": 0.025,
-   "batchOut": 0.2,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 272000,
-   "maxOutput": 128000,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": "2026-12-11",
-   "apiNames": [
-    "gpt-5-nano",
-    "gpt-5-nano-2025-08-07"
-   ],
-   "source": "https://developers.openai.com/api/docs/pricing",
-   "src": "gpt-5-nano"
   },
   {
    "key": "ministral-3-8b",
@@ -594,36 +564,6 @@
    ],
    "source": "https://ai.google.dev/gemini-api/docs/pricing",
    "src": "gemini-3.1-flash-lite"
-  },
-  {
-   "key": "gpt-5-mini",
-   "name": "GPT-5 Mini",
-   "provider": "OpenAI",
-   "input": 0.25,
-   "output": 2,
-   "cached": 0.025,
-   "cacheWrite": null,
-   "batchIn": 0.125,
-   "batchOut": 1,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 272000,
-   "maxOutput": 128000,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": "2026-12-11",
-   "apiNames": [
-    "gpt-5-mini",
-    "gpt-5-mini-2025-08-07"
-   ],
-   "source": "https://developers.openai.com/api/docs/pricing",
-   "src": "gpt-5-mini"
   },
   {
    "key": "gpt-4-1-mini",
@@ -1359,36 +1299,6 @@
    "src": "genie-4"
   },
   {
-   "key": "gpt-5",
-   "name": "GPT-5",
-   "provider": "OpenAI",
-   "input": 1.25,
-   "output": 10,
-   "cached": 0.125,
-   "cacheWrite": null,
-   "batchIn": 0.625,
-   "batchOut": 5,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 272000,
-   "maxOutput": 128000,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": "2026-12-11",
-   "apiNames": [
-    "gpt-5",
-    "gpt-5-2025-08-07"
-   ],
-   "source": "https://developers.openai.com/api/docs/pricing",
-   "src": "gpt-5"
-  },
-  {
    "key": "gpt-5-1",
    "name": "GPT-5.1",
    "provider": "OpenAI",
@@ -1477,36 +1387,6 @@
    ],
    "source": "https://developers.openai.com/api/docs/pricing",
    "src": "gpt-4.1"
-  },
-  {
-   "key": "o3",
-   "name": "o3",
-   "provider": "OpenAI",
-   "input": 2,
-   "output": 8,
-   "cached": 0.5,
-   "cacheWrite": null,
-   "batchIn": 1,
-   "batchOut": 4,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 200000,
-   "maxOutput": 100000,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": "2026-12-11",
-   "apiNames": [
-    "o3",
-    "o3-2025-04-16"
-   ],
-   "source": "https://developers.openai.com/api/docs/pricing",
-   "src": "o3"
   },
   {
    "key": "claude-sonnet-5",
@@ -2329,6 +2209,35 @@
    "src": "claude-fable-5-2"
   },
   {
+   "key": "gpt-6-3-astra",
+   "name": "GPT-6.3 Astra",
+   "provider": "OpenAI",
+   "input": 8,
+   "output": 40,
+   "cached": 0.4,
+   "cacheWrite": 10,
+   "batchIn": 4,
+   "batchOut": 20,
+   "longIn": 16,
+   "longOut": 60,
+   "longAt": 272000,
+   "context": 922000,
+   "maxOutput": 128000,
+   "vision": true,
+   "reasoning": true,
+   "caching": true,
+   "tools": true,
+   "pdf": true,
+   "web": true,
+   "preview": false,
+   "deprecates": null,
+   "apiNames": [
+    "gpt-6.3-astra"
+   ],
+   "source": "https://developers.openai.com/api/docs/pricing",
+   "src": "gpt-6.3-astra"
+  },
+  {
    "key": "gpt-6-2-astra",
    "name": "GPT-6.2 Astra",
    "provider": "OpenAI",
@@ -2385,35 +2294,6 @@
    ],
    "source": "https://developers.openai.com/api/docs/pricing",
    "src": "gpt-6.2-astra-law"
-  },
-  {
-   "key": "gpt-6-3-astra",
-   "name": "GPT-6.3 Astra",
-   "provider": "OpenAI",
-   "input": 8,
-   "output": 40,
-   "cached": 0.4,
-   "cacheWrite": 10,
-   "batchIn": 4,
-   "batchOut": 20,
-   "longIn": 16,
-   "longOut": 60,
-   "longAt": 272000,
-   "context": 922000,
-   "maxOutput": 128000,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": null,
-   "apiNames": [
-    "gpt-6.3-astra"
-   ],
-   "source": "https://developers.openai.com/api/docs/pricing",
-   "src": "gpt-6.3-astra"
   },
   {
    "key": "claude-fable-5",
