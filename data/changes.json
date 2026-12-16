@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-16",
+  "key": "gemini-4-argon",
+  "model": "Gemini 4 Argon",
+  "provider": "Google",
+  "commit": "d872220c16f0ffcbfce694767e8666aca069f7b9",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-12",
   "key": "gpt-5",
   "model": "GPT-5",

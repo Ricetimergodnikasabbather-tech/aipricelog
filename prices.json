@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:00Z",
+ "updated": "2026-12-16T02:26Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -1797,35 +1797,6 @@
    ],
    "source": "https://platform.claude.com/docs/en/about-claude/pricing",
    "src": "claude-opus-5-5"
-  },
-  {
-   "key": "gemini-4-argon",
-   "name": "Gemini 4 Argon",
-   "provider": "Google",
-   "input": 4,
-   "output": 20,
-   "cached": 0.2,
-   "cacheWrite": null,
-   "batchIn": 2,
-   "batchOut": 10,
-   "longIn": null,
-   "longOut": null,
-   "longAt": null,
-   "context": 1048576,
-   "maxOutput": 1048576,
-   "vision": true,
-   "reasoning": true,
-   "caching": true,
-   "tools": true,
-   "pdf": true,
-   "web": true,
-   "preview": false,
-   "deprecates": "2026-12-15",
-   "apiNames": [
-    "gemini-4-argon"
-   ],
-   "source": "https://ai.google.dev/gemini-api/docs/pricing",
-   "src": "gemini-4-argon"
   },
   {
    "key": "gemini-4-carbon",

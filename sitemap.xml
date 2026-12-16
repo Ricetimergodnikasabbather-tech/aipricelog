@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://aipricelog.com/</loc><lastmod>2026-12-12</lastmod></url>
-<url><loc>https://aipricelog.com/changes.html</loc><lastmod>2026-12-12</lastmod></url>
+<url><loc>https://aipricelog.com/</loc><lastmod>2026-12-16</lastmod></url>
+<url><loc>https://aipricelog.com/changes.html</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://aipricelog.com/about.html</loc><lastmod>2023-11-22</lastmod></url>
 <url><loc>https://aipricelog.com/openai/</loc><lastmod>2026-12-12</lastmod></url>
 <url><loc>https://aipricelog.com/anthropic/</loc><lastmod>2026-12-02</lastmod></url>
-<url><loc>https://aipricelog.com/google/</loc><lastmod>2026-12-11</lastmod></url>
+<url><loc>https://aipricelog.com/google/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://aipricelog.com/xai/</loc><lastmod>2026-11-28</lastmod></url>
 <url><loc>https://aipricelog.com/deepseek/</loc><lastmod>2026-12-09</lastmod></url>
 <url><loc>https://aipricelog.com/mistral/</loc><lastmod>2026-12-02</lastmod></url>
@@ -69,7 +69,6 @@
 <url><loc>https://aipricelog.com/models/claude-sonnet-4-6/</loc><lastmod>2026-03-27</lastmod></url>
 <url><loc>https://aipricelog.com/models/gemini-4-neon/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://aipricelog.com/models/claude-opus-5-5/</loc><lastmod>2026-09-22</lastmod></url>
-<url><loc>https://aipricelog.com/models/gemini-4-argon/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://aipricelog.com/models/gemini-4-carbon/</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://aipricelog.com/models/claude-opus-4-5/</loc><lastmod>2025-11-24</lastmod></url>
 <url><loc>https://aipricelog.com/models/claude-opus-4-6/</loc><lastmod>2026-02-06</lastmod></url>
