@@ -4,7 +4,7 @@
   "key": "gemini-4-argon",
   "model": "Gemini 4 Argon",
   "provider": "Google",
-  "commit": "d872220c16f0ffcbfce694767e8666aca069f7b9",
+  "commit": "24f332c177517586b7a59e82580b5ce5f96cb04e",
   "type": "removed"
  },
  {
