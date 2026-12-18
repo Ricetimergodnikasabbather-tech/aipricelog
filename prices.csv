@@ -2,6 +2,8 @@ key,name,provider,input,output,cached_input,batch_input,batch_output,context,max
 ministral-3-3b,Ministral 3 3B,Mistral,0.1,0.1,0.01,,,262144,131072,true,false,false,false,
 ministral-3-8b,Ministral 3 8B,Mistral,0.15,0.15,0.015,,,262144,262144,true,false,false,false,
 voxtral-small,Voxtral Small,Mistral,0.1,0.3,0.01,,,32768,32768,false,false,false,false,
+mistral-5-nano,Mistral 5 Nano,Mistral,0.105,0.3,0.0125,,,1048576,256000,true,true,true,false,
+mistral-5-0-nano,Mistral 5.0 Nano,Mistral,0.105,0.3,0.0125,,,1048576,256000,true,true,true,false,
 deepseek-coder,DeepSeek Coder,DeepSeek,0.14,0.28,0.014,,,128000,4096,false,false,true,false,
 gemini-2-5-flash-lite,Gemini 2.5 Flash Lite,Google,0.1,0.4,0.01,0.05,0.2,1048576,65536,true,true,true,false,
 gpt-6-luna,GPT-6 Luna,OpenAI,0.1,0.5,0.01,0.05,0.25,922000,128000,true,true,true,false,
@@ -10,6 +12,8 @@ claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.1,0.5,0.01,0.05,0.25,1000000,12800
 mistral-tiny,Mistral Tiny,Mistral,0.25,0.25,0.025,,,32000,8191,false,false,false,false,
 gpt-4o-mini,GPT-4o Mini,OpenAI,0.15,0.6,0.075,0.075,0.3,128000,16384,true,false,true,false,2027-01-14
 mistral-small,Mistral Small,Mistral,0.15,0.6,0.015,,,262144,262144,true,true,false,false,
+mistral-5-flash,Mistral 5 Flash,Mistral,0.21,0.6,0.025,,,1048576,256000,true,true,true,false,
+mistral-5-0-flash,Mistral 5.0 Flash,Mistral,0.21,0.6,0.025,,,1048576,256000,true,true,true,false,
 deepseek-v3-2,DeepSeek V3.2,DeepSeek,0.28,0.4,0.028,,,163840,163840,false,true,true,false,
 codestral,Codestral,Mistral,0.3,0.9,0.03,,,128000,128000,false,false,false,false,2026-12-31
 gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,true,false,

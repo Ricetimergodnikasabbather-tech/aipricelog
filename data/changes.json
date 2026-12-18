@@ -1,5 +1,41 @@
 [
  {
+  "date": "2026-12-18",
+  "key": "mistral-5-flash",
+  "model": "Mistral 5 Flash",
+  "provider": "Mistral",
+  "commit": "8e2c9bcec8237a24aa21311477a5e31021b75835",
+  "type": "added",
+  "note": "$0.21 in / $0.6 out"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "mistral-5-0-flash",
+  "model": "Mistral 5.0 Flash",
+  "provider": "Mistral",
+  "commit": "8e2c9bcec8237a24aa21311477a5e31021b75835",
+  "type": "added",
+  "note": "$0.21 in / $0.6 out"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "mistral-5-nano",
+  "model": "Mistral 5 Nano",
+  "provider": "Mistral",
+  "commit": "8e2c9bcec8237a24aa21311477a5e31021b75835",
+  "type": "added",
+  "note": "$0.105 in / $0.3 out"
+ },
+ {
+  "date": "2026-12-18",
+  "key": "mistral-5-0-nano",
+  "model": "Mistral 5.0 Nano",
+  "provider": "Mistral",
+  "commit": "8e2c9bcec8237a24aa21311477a5e31021b75835",
+  "type": "added",
+  "note": "$0.105 in / $0.3 out"
+ },
+ {
   "date": "2026-12-16",
   "key": "gemini-4-argon",
   "model": "Gemini 4 Argon",
