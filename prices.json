@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:56Z",
+ "updated": "2026-12-19T12:25Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -1326,6 +1326,64 @@
    ],
    "source": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
    "src": "gemini-4-hydrogen"
+  },
+  {
+   "key": "gemini-helium",
+   "name": "Gemini Helium",
+   "provider": "Google",
+   "input": 1.5,
+   "output": 7.5,
+   "cached": 0.075,
+   "cacheWrite": null,
+   "batchIn": 0.75,
+   "batchOut": 3.75,
+   "longIn": null,
+   "longOut": null,
+   "longAt": null,
+   "context": 1048576,
+   "maxOutput": 1048576,
+   "vision": true,
+   "reasoning": true,
+   "caching": true,
+   "tools": true,
+   "pdf": true,
+   "web": true,
+   "preview": false,
+   "deprecates": null,
+   "apiNames": [
+    "gemini-helium"
+   ],
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+   "src": "gemini-helium"
+  },
+  {
+   "key": "gemini-4-helium-eap",
+   "name": "Gemini 4 Helium Eap",
+   "provider": "Google",
+   "input": 1.5,
+   "output": 7.5,
+   "cached": 0.075,
+   "cacheWrite": null,
+   "batchIn": 0.75,
+   "batchOut": 3.75,
+   "longIn": null,
+   "longOut": null,
+   "longAt": null,
+   "context": 1048576,
+   "maxOutput": 1048576,
+   "vision": true,
+   "reasoning": true,
+   "caching": true,
+   "tools": true,
+   "pdf": true,
+   "web": true,
+   "preview": false,
+   "deprecates": null,
+   "apiNames": [
+    "gemini-4-helium-eap"
+   ],
+   "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-helium",
+   "src": "gemini-4-helium-eap"
   },
   {
    "key": "gemini-3-5-flash",

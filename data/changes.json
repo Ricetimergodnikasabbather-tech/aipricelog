@@ -1,5 +1,23 @@
 [
  {
+  "date": "2026-12-19",
+  "key": "gemini-helium",
+  "model": "Gemini Helium",
+  "provider": "Google",
+  "commit": "0862d514db51561b85e7dd9b0764c3d407c35d3a",
+  "type": "added",
+  "note": "$1.5 in / $7.5 out"
+ },
+ {
+  "date": "2026-12-19",
+  "key": "gemini-4-helium-eap",
+  "model": "Gemini 4 Helium Eap",
+  "provider": "Google",
+  "commit": "0862d514db51561b85e7dd9b0764c3d407c35d3a",
+  "type": "added",
+  "note": "$1.5 in / $7.5 out"
+ },
+ {
   "date": "2026-12-18",
   "key": "mistral-5-flash",
   "model": "Mistral 5 Flash",
