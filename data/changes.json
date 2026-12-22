@@ -1,5 +1,40 @@
 [
  {
+  "date": "2026-12-22",
+  "key": "gpt-6-3-astra-law",
+  "model": "GPT-6.3 Astra Law",
+  "provider": "OpenAI",
+  "commit": "d72be3331a65d61fbbc286a91ffda9a44a1deb56",
+  "type": "added",
+  "note": "$8 in / $40 out"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "claude-opus-5-6",
+  "model": "Claude Opus 5.6",
+  "provider": "Anthropic",
+  "commit": "d72be3331a65d61fbbc286a91ffda9a44a1deb56",
+  "type": "added",
+  "note": "$4 in / $20 out"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "claude-sonnet-5-6",
+  "model": "Claude Sonnet 5.6",
+  "provider": "Anthropic",
+  "commit": "d72be3331a65d61fbbc286a91ffda9a44a1deb56",
+  "type": "added",
+  "note": "$2 in / $10 out"
+ },
+ {
+  "date": "2026-12-22",
+  "key": "gemini-4-helium-eap",
+  "model": "Gemini 4 Helium Eap",
+  "provider": "Google",
+  "commit": "d72be3331a65d61fbbc286a91ffda9a44a1deb56",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-19",
   "key": "gemini-helium",
   "model": "Gemini Helium",
