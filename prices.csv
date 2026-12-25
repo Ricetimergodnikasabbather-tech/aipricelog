@@ -1,5 +1,5 @@
 key,name,provider,input,output,cached_input,batch_input,batch_output,context,max_output,vision,reasoning,caching,preview,retires
-ministral-3-3b,Ministral 3 3B,Mistral,0.1,0.1,0.01,0.05,0.05,262144,131072,true,false,false,false,
+ministral-3-3b,Ministral 3 3B,Mistral,0.1,0.1,0.01,0.05,0.05,131072,131072,true,false,false,false,
 ministral-3-8b,Ministral 3 8B,Mistral,0.15,0.15,0.015,0.075,0.075,262144,262144,true,false,false,false,
 voxtral-small,Voxtral Small,Mistral,0.1,0.3,0.01,0.05,0.15,32768,32768,false,false,false,false,
 mistral-5-nano,Mistral 5 Nano,Mistral,0.105,0.3,0.0125,0.0525,0.15,1048576,256000,true,true,true,false,
@@ -15,7 +15,7 @@ mistral-small,Mistral Small,Mistral,0.15,0.6,0.015,0.075,0.3,262144,262144,true,
 mistral-5-flash,Mistral 5 Flash,Mistral,0.21,0.6,0.025,0.105,0.3,1048576,256000,true,true,true,false,
 mistral-5-0-flash,Mistral 5.0 Flash,Mistral,0.21,0.6,0.025,0.105,0.3,1048576,256000,true,true,true,false,
 deepseek-v3-2,DeepSeek V3.2,DeepSeek,0.28,0.4,0.028,,,163840,163840,false,true,true,false,
-codestral,Codestral,Mistral,0.3,0.9,0.03,0.15,0.45,128000,128000,false,false,false,false,2026-12-31
+codestral,Codestral,Mistral,0.3,0.9,0.03,0.15,0.45,256000,128000,false,false,false,false,2026-12-31
 gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,true,false,
 gpt-5-4-nano,GPT-5.4 Nano,OpenAI,0.2,1.25,0.02,0.1,0.625,272000,128000,true,true,true,false,2027-04-01
 deepseek-v3,DeepSeek V3,DeepSeek,0.27,1.1,0.07,,,65536,8192,false,false,true,false,
@@ -26,7 +26,7 @@ gpt-4-1-mini,GPT-4.1 Mini,OpenAI,0.4,1.6,0.1,0.2,0.8,1047576,32768,true,false,tr
 mistral-large-3,Mistral Large 3,Mistral,0.5,1.5,0.05,0.25,0.75,262144,262144,true,false,false,false,
 gemini-3-5-flash-lite,Gemini 3.5 Flash Lite,Google,0.3,2.5,0.03,0.15,1.25,1048576,65536,true,true,true,false,
 deepseek-r1,DeepSeek R1,DeepSeek,0.55,2.19,0.14,,,65536,8192,false,true,true,false,
-mistral-large-4,Mistral Large 4,Mistral,0.7,2.1,0.07,0.35,1.05,1048576,1048576,true,true,true,false,
+mistral-large-4,Mistral Large 4,Mistral,0.7,2.1,0.07,0.35,1.05,1048576,262144,true,true,true,false,
 gemini-3-flash-preview,Gemini 3 Flash Preview,Google,0.5,3,0.05,0.25,1.5,1048576,65536,true,true,true,true,
 gemini-3-6-flash,Gemini 3.6 Flash,Google,0.75,3.75,0.075,0.375,1.875,1048576,65536,true,true,true,false,
 gemini-3-7-flash,Gemini 3.7 Flash,Google,0.75,3.75,0.075,0.375,1.875,1048576,65536,true,true,true,false,

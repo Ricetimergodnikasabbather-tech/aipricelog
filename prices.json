@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:00Z",
+ "updated": "2026-12-25T13:58Z",
  "unit": "USD per 1M tokens",
  "source": "https://aipricelog.com",
  "models": [
@@ -16,7 +16,7 @@
    "longIn": null,
    "longOut": null,
    "longAt": null,
-   "context": 262144,
+   "context": 131072,
    "maxOutput": 131072,
    "vision": true,
    "reasoning": false,
@@ -489,7 +489,7 @@
    "longIn": null,
    "longOut": null,
    "longAt": null,
-   "context": 128000,
+   "context": 256000,
    "maxOutput": 128000,
    "vision": false,
    "reasoning": false,
@@ -618,11 +618,10 @@
    "preview": false,
    "deprecates": null,
    "apiNames": [
-    "deepseek-v4-1-flash-1017",
-    "deepseek-v4-1-flash-1214"
+    "deepseek-v4-1-flash-1017"
    ],
-   "source": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release",
-   "src": "deepseek-v4-1-flash-1214"
+   "source": "https://docs.mistral.ai/models/deepseek-v4-flash-1017",
+   "src": "deepseek-v4-1-flash-1017"
   },
   {
    "key": "deepseek-flash",
@@ -813,7 +812,7 @@
    "longOut": null,
    "longAt": null,
    "context": 1048576,
-   "maxOutput": 1048576,
+   "maxOutput": 262144,
    "vision": true,
    "reasoning": true,
    "caching": true,
