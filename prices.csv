@@ -15,7 +15,6 @@ mistral-small,Mistral Small,Mistral,0.15,0.6,0.015,0.075,0.3,262144,262144,true,
 mistral-5-flash,Mistral 5 Flash,Mistral,0.21,0.6,0.025,0.105,0.3,1048576,256000,true,true,true,false,
 mistral-5-0-flash,Mistral 5.0 Flash,Mistral,0.21,0.6,0.025,0.105,0.3,1048576,256000,true,true,true,false,
 deepseek-v3-2,DeepSeek V3.2,DeepSeek,0.28,0.4,0.028,,,163840,163840,false,true,true,false,
-codestral,Codestral,Mistral,0.3,0.9,0.03,0.15,0.45,256000,128000,false,false,false,false,2026-12-31
 gpt-5-6-luna,GPT-5.6 Luna,OpenAI,0.2,1.2,0.02,0.1,0.6,922000,128000,true,true,true,false,
 gpt-5-4-nano,GPT-5.4 Nano,OpenAI,0.2,1.25,0.02,0.1,0.625,272000,128000,true,true,true,false,2027-04-01
 deepseek-v3,DeepSeek V3,DeepSeek,0.27,1.1,0.07,,,65536,8192,false,false,true,false,
@@ -28,15 +27,15 @@ gemini-3-5-flash-lite,Gemini 3.5 Flash Lite,Google,0.3,2.5,0.03,0.15,1.25,104857
 deepseek-r1,DeepSeek R1,DeepSeek,0.55,2.19,0.14,,,65536,8192,false,true,true,false,
 mistral-large-4,Mistral Large 4,Mistral,0.7,2.1,0.07,0.35,1.05,1048576,262144,true,true,true,false,
 gemini-3-flash-preview,Gemini 3 Flash Preview,Google,0.5,3,0.05,0.25,1.5,1048576,65536,true,true,true,true,
-gemini-3-6-flash,Gemini 3.6 Flash,Google,0.75,3.75,0.075,0.375,1.875,1048576,65536,true,true,true,false,
 gemini-3-7-flash,Gemini 3.7 Flash,Google,0.75,3.75,0.075,0.375,1.875,1048576,65536,true,true,true,false,
-gemini-3-8-flash,Gemini 3.8 Flash,Google,0.75,3.75,0.075,0.375,1.875,1048576,65536,true,true,true,false,
 grok-4-20,Grok 4.20,xAI,1.25,2.5,0.2,1,2,1000000,1000000,true,true,true,false,
 grok-4-3,Grok 4.3,xAI,1.25,2.5,0.2,1,2,1000000,1000000,true,true,true,false,
 gpt-5-4-mini,GPT-5.4 Mini,OpenAI,0.75,4.5,0.075,0.375,2.25,272000,128000,true,true,true,false,
 deepseek-v4-pro,DeepSeek V4 Pro,DeepSeek,1.32,3.96,0.044,,,1000000,393216,false,true,true,false,
 claude-haiku-4-5,Claude Haiku 4.5,Anthropic,1,5,0.1,0.5,2.5,200000,64000,true,true,true,false,
 gpt-6-1-terra,GPT-6.1 Terra,OpenAI,1,5,0.05,0.5,2.5,922000,128000,true,true,true,false,
+gemini-3-6-flash,Gemini 3.6 Flash,Google,1.5,7.5,0.15,0.75,3.75,1048576,65536,true,true,true,false,
+gemini-3-8-flash,Gemini 3.8 Flash,Google,1.5,7.5,0.15,0.75,3.75,1048576,65536,true,true,true,false,
 mistral-medium-3,Mistral Medium 3,Mistral,1.5,7.5,0.15,0.75,3.75,262144,262144,true,true,false,false,2027-04-30
 mistral-medium-3-5,Mistral Medium 3.5,Mistral,1.5,7.5,0.15,0.75,3.75,262144,262144,true,true,false,false,2027-04-30
 grok-4-5,Grok 4.5,xAI,2,6,0.3,1.6,4.8,500000,500000,true,true,true,false,

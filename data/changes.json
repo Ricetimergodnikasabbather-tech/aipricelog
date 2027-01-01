@@ -1,5 +1,53 @@
 [
  {
+  "date": "2027-01-01",
+  "key": "gemini-3-6-flash",
+  "model": "Gemini 3.6 Flash",
+  "provider": "Google",
+  "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+  "type": "input",
+  "old": 0.75,
+  "new": 1.5
+ },
+ {
+  "date": "2027-01-01",
+  "key": "gemini-3-6-flash",
+  "model": "Gemini 3.6 Flash",
+  "provider": "Google",
+  "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+  "type": "output",
+  "old": 3.75,
+  "new": 7.5
+ },
+ {
+  "date": "2027-01-01",
+  "key": "gemini-3-8-flash",
+  "model": "Gemini 3.8 Flash",
+  "provider": "Google",
+  "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+  "type": "input",
+  "old": 0.75,
+  "new": 1.5
+ },
+ {
+  "date": "2027-01-01",
+  "key": "gemini-3-8-flash",
+  "model": "Gemini 3.8 Flash",
+  "provider": "Google",
+  "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+  "type": "output",
+  "old": 3.75,
+  "new": 7.5
+ },
+ {
+  "date": "2027-01-01",
+  "key": "codestral",
+  "model": "Codestral",
+  "provider": "Mistral",
+  "commit": "799bd405ad70c08090be1f5c863d24f887cee73d",
+  "type": "removed"
+ },
+ {
   "date": "2026-12-25",
   "key": "codestral",
   "model": "Codestral",
